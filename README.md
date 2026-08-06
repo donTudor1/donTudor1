@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @donTudor1
-- 👀 I’m interested in Crypto, Tech & Cars
-- 🌱 I’m currently learning Computer Science > OOP
+- 👀 I’m interested in Tech & Cars
+- 🌱 I’m currently learning Computer Science > OOP 
 
 <!---
 donTudor1/donTudor1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
